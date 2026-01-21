@@ -1,0 +1,11 @@
+# Java
+target/
+*.class
+
+# Node/Angular
+node_modules/
+dist/
+.angular/
+
+# Docker/Environment
+.env
